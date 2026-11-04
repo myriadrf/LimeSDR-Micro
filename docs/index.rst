@@ -35,7 +35,7 @@ RF
      - Value
      - Notes
    * - Configuration
-     - MISO (1T2R expandable to 1T4R)
+     - SIMO (1T2R expandable to 1T4R) [#rxexp]_
      - Full-duplex
    * - Frequency Range
      - 30 MHz – 3.8 GHz
@@ -55,6 +55,8 @@ RF
    * - Rx Gain Range
      - 89 dB
      - LNA + TIA + PGA combined
+
+.. [#rxexp] As supplied, LimeSDR Micro operates in a SIMO configuration with one transmit and two receive channels. It can be expanded to up to four receive channels via two analogue baseband inputs on the RX observation FPC connector.
 
 Digital Interface
 =================
@@ -136,13 +138,13 @@ Devices
 Clock system
 ============
 
-* 30.72 MHz on board VCTCXO
+* 30.72 MHz on-board VCTCXO
 * VCTCXO may be tuned by GPSDO function or external PPS reference
 * Reference clock input and output connectors
 * 1PPS input and output
 
-General user inputs/outputs:
-============================
+General user inputs/outputs
+===========================
 
 * 2x Green LEDs
 * 4x GPIOs in GPIO connector (not available on mPCIe v1.1)
@@ -153,12 +155,12 @@ Connections
 * Coaxial RF connectors
 * BB processor JTAG connector (unpopulated)
 * M.2 B+M key / mPCIe edge connector
-* RF Baseband 15-pin FPC connectors
+* Baseband 15-pin FPC connectors (LMS7002M TX2 and LA9310 RX observation)
 
 Purchasing
 **********
 
-Please see the  `Crowd Supply website`_ for purchasing options.
+Please see the `Crowd Supply website`_ for purchasing options.
 
 Regulatory
 **********

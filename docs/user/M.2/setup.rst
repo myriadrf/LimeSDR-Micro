@@ -4,7 +4,7 @@ Hardware Setup
 Host Interface
 ==============
 
-LimeSDR Micro can be plugged into a M.2 slot with B or M key on the host device. 
+LimeSDR Micro can be plugged into an M.2 slot with B or M key on the host device. 
 
 The host must provide a PCIe x1 interface (Gen 3 recommended) and supply power (3.3 V) via the M.2 connector.
 
@@ -16,7 +16,7 @@ Cooling
 
 Depending on the application, host system and ambient temperature, additional cooling may be required to ensure reliable operation of the LimeSDR Micro board. This may be in the form of airflow through the host system, or a dedicated heatsink fitted to the board.
 
-When designing a cooling solution for a LimeSDR Micro M.2–based system, power dissipation should be evaluated based on the specific user configuration and use case. In general, the LimeSDR Micro M.2 cooling solution should be designed to dissipate at least 10 W of power, providing sufficient thermal margin to ensure safe and reliable operation during peak loads.
+When designing a cooling solution for a LimeSDR Micro M.2-based system, power dissipation should be evaluated based on the specific user configuration and use case. In general, the LimeSDR Micro M.2 cooling solution should be designed to dissipate at least 10 W of power, providing sufficient thermal margin to ensure safe and reliable operation during peak loads.
 
 .. note::
    In the event of errors, instability or reduced performance, check the board temperature to ensure that it is within the specified operating range.
@@ -29,7 +29,7 @@ RF Connections
   
   Figure 4. LimeSDR Micro M.2 2280 v1.x board top with RF connector positions
 
-Figure 4 shows the LimeSDR Micro M.2 v1.1 and v1.2 board. On LimeSDR Micro M.2 v1.0, the J2 position is occupied by connector X3 (RX AUX), which is not connected.
+Figure 4 shows the LimeSDR Micro M.2 v1.1 and v1.2 board. On LimeSDR Micro M.2 v1.0, connector X3 (RX AUX, not connected) is fitted in the location used by J2 on newer boards.
 
 .. table:: Table 2. RF Connectors
 

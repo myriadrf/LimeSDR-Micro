@@ -24,17 +24,17 @@ Main VCTCXO parameters are listed in Table 12.
      - ± 1 ppm max
    * - Stability (-40 to 85 °C)
      - ± 50 ppb max
-   * - Long term stability (first year)
+   * - Long-term stability (first year)
      - ± 2 ppm max, ± 1.5 ppm max
    * - Control voltage range
-     - 0.5 V .. 2.5 V
+     - 0.5 V to 2.5 V
    * - Frequency tuning
      - ± 5 ppm 
    * - Slope
      - +7.5 ppm/V
 
 Analogue switch IC16 selects the clock source for clock buffer IC15: the on-board VCTCXO XO1 (CLK_XO) or an external clock (CLK_IN) 
-from MHF4 connector J2 or the M.2 connector (X9). The buffered clock signal LMK_CLKOUT4 can be fed to other boards through 
+from MHF4 connector J2 (CLK_EXT) or the M.2 connector (X9, M.2_CLK_IN). The buffered clock signal LMK_CLKOUT4 can be fed to other boards through 
 the M.2 connector (X9), and LMK_CLKOUT1 through MHF4 connector J2 when R158 is fitted.
 
 The board clock lines and related signals are listed in Table 13.
@@ -44,11 +44,11 @@ The board clock lines and related signals are listed in Table 13.
     +----------------------+---------------------------+------------------+-----------------------------------------------------+
     | **Source**           | **Schematic signal name** | **I/O standard** | **Description**                                     |
     +======================+===========================+==================+=====================================================+
-    | External (J2)        | CLK_IN                    | 3.3 V            | External reference clock input (MHF4)               |
+    | External (J2)        | CLK_EXT                   | 3.3 V            | External reference clock input (MHF4)               |
     +----------------------+---------------------------+------------------+-----------------------------------------------------+
     | External (J4)        | ADF_REF_IN                | 3.3 V            | External phase detector input (MHF4)                |
     +----------------------+---------------------------+------------------+-----------------------------------------------------+
-    | Clock buffer (IC15)  | LMK_CLKOUT1               | 3.3 V            | Reference clock output (J2, R158 not fitted)        |
+    | Clock buffer (IC15)  | LMK_CLKOUT1               | 3.3 V            | Reference clock output (J2, optional, fit R158)     |
     |                      +---------------------------+------------------+-----------------------------------------------------+
     |                      | LMK_CLKOUT4               | 1.8 V            | Reference clock output (M.2)                        |
     |                      +---------------------------+------------------+-----------------------------------------------------+

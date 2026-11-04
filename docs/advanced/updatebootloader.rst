@@ -56,7 +56,7 @@ Updating the Bootloader
    If any other message is displayed, or if the utility reports an error, copy the error message and contact the Lime Microsystems support team for further assistance.
 
 8. After successful programming, shut down the host computer using the normal operating system shutdown procedure.
-9. Once the computer has completely powered off, set the board's boot source back to I\ :sup:`2`\ C EEPROM. See :doc:`/advanced/boot_source/index` for instructions specific to your board's form factor and version.
+9. Once the computer has completely powered off, set the board's boot source to I\ :sup:`2`\ C EEPROM. See :doc:`/advanced/boot_source/index` for instructions specific to your board's form factor and version.
 10. The board is now ready for the subsequent functional test procedure.
 
 .. note::

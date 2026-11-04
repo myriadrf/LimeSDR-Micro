@@ -216,7 +216,7 @@ The connector pinout and signals, compared with the Mini PCIe specification, are
    * - 51
      - Reserved
      - PCIE_W_DISABLE2#
-     - GPIO input (R12)
+     - BB processor GPIO_19 input (pin R12)
    * - 52
      - 3.3Vaux
      - VCC3P3_MPCIE

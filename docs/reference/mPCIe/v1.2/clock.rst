@@ -24,10 +24,10 @@ Main VCTCXO parameters are listed in Table 12.
      - ± 1 ppm max
    * - Stability (-40 to 85 °C)
      - ± 50 ppb max
-   * - Long term stability (first year)
+   * - Long-term stability (first year)
      - ± 2 ppm max, ± 1.5 ppm max
    * - Control voltage range
-     - 0.5 V .. 2.5 V
+     - 0.5 V to 2.5 V
    * - Frequency tuning
      - ± 5 ppm 
    * - Slope
@@ -35,7 +35,7 @@ Main VCTCXO parameters are listed in Table 12.
 
 Analogue switch IC17 selects the clock source for clock buffer IC16: the on-board VCTCXO XO1 (CLK_XO) or an external 
 clock (CLK_IN). The source is selected by I/O expander output EXT_CLK_CTRL. By default, CLK_IN is connected to both 
-U.FL connector J2 (through R155) and the mPCIe connector (X9, through R154), so only one external clock source should 
+U.FL connector J2 (CLK_EXT, through R155) and the mPCIe connector (X9, PCIE_CLK_IN, through R154), so only one external clock source should 
 be connected at a time. The buffered clock signal LMK_CLKOUT4 can be fed to other boards through the mPCIe connector (X9), 
 via analogue switch IC18 controlled by I/O expander output SMB_CLK_CTRL. J2 can be used as a clock output (LMK_CLKOUT3) 
 by fitting R156 and removing R155.
@@ -53,7 +53,7 @@ The board clock lines and related signals are listed in Table 13.
     +----------------------+---------------------------+------------------+-----------------------------------------------------+
     | External (J4)        | ADF_REF_IN                | 3.3 V            | External phase detector input (U.FL)                |
     +----------------------+---------------------------+------------------+-----------------------------------------------------+
-    | Clock buffer (IC16)  | LMK_CLKOUT3               | 3.3 V            | Reference clock output (J2, R156 NF)                |
+    | Clock buffer (IC16)  | LMK_CLKOUT3               | 3.3 V            | Reference clock output (J2, optional, fit R156)     |
     |                      +---------------------------+------------------+-----------------------------------------------------+
     |                      | LMK_CLKOUT4               | 3.3 V            | Reference clock output (mPCIe) via IC18             |
     |                      +---------------------------+------------------+-----------------------------------------------------+

@@ -18,7 +18,7 @@ v1.0, v1.1 and v1.2 boards are supported by the same software. The main features
    * - v1.1
      - * PCIe Gen 3 support
        * TDD control signal output on MHF4 connector (J2)
-       * 1PPS input or output on MHF4 connector (J5)
+       * 1PPS input and output combined on MHF4 connector (J5), direction selectable
        * ESD protection on RF and GNSS antenna connectors
    * - v1.0
      - Initial version

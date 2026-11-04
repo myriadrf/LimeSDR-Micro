@@ -4,12 +4,12 @@ RF Transceiver
 The `LMS7002M`_ analog baseband interface and control signals are described below.
 
 Analog Baseband Interface
-==========================
+=========================
 
 The LMS7002M uses differential analog baseband I/Q signals to transfer data to and from the NXP baseband processor, rather than the digital LimeLight interface. The LMS7002M's internal DACs/ADCs and digital Transceiver Signal Processor (TSP) are bypassed, since the LA9310 baseband processor performs its own data conversion and digital signal processing.
 
 * TX signals LMS_TX1_BB_I/Q_P/N where I/Q indicates in-phase and quadrature signals and P/N indicates differential positive and negative pairs. 
-* RX signals LMS_RX1/2_BB_I/Q_P/N where RX1/2 indicates RF channel 1 or 2, I/Q indicates I and Q signals and P/N indicates differential positive and negative pairs. 
+* RX signals LMS_RX1/2_BB_I/Q_P/N where RX1/2 indicates RF channel 1 or 2, I/Q indicates in-phase and quadrature signals and P/N indicates differential positive and negative pairs. 
 
 Only one TX channel (TX1) is connected to the BB processor; the baseband pins of the second LMS7002M TX channel (TX2) are connected to the 15-pin FPC connector (X6) described in Table 8.
 
@@ -161,9 +161,9 @@ LMS7002M Pins
     +----------------------+----------------------------+-----------------------------+-----------------------+--------------------------+----------------------------------------------+
     | U29                  | TXEN                       | LMS_TXEN                    | M15                   | LNA1_EN/GPIO_11          | Via level converter (IC9); pulled up by R11  |
     +----------------------+----------------------------+-----------------------------+-----------------------+--------------------------+----------------------------------------------+
-    | V34                  | RXEN                       | LMS_RXEN                    |                       |                          | Pulled-up by R12                             |
+    | V34                  | RXEN                       | LMS_RXEN                    |                       |                          | Pulled up by R12                             |
     +----------------------+----------------------------+-----------------------------+-----------------------+--------------------------+----------------------------------------------+
-    | U33                  | CORE_LDO_EN                | LMS_CORE_LDO_EN             |                       |                          | Pulled-down by R15                           |
+    | U33                  | CORE_LDO_EN                | LMS_CORE_LDO_EN             |                       |                          | Tied to GND via R15 (R13 not fitted)         |
     +----------------------+----------------------------+-----------------------------+-----------------------+--------------------------+----------------------------------------------+
     | V30                  | LOGIC_RESET                |                             |                       |                          | GND                                          |
     +----------------------+----------------------------+-----------------------------+-----------------------+--------------------------+----------------------------------------------+

@@ -10,7 +10,7 @@ The LimeSDR Micro M.2 v1.0 board uses a pair of resistors, R117 and R126, to cho
 
    R117 connects the LA9310's ``CFG_BOOT_SRC0`` pin to the 1.8 V power rail (``VCC1P8``), while R126 connects it to ground.
 
-The resistors' location on the board is shown below.
+The resistor locations on the board are shown in Figure 1.
 
 .. figure:: /images/LimeSDR-Micro_M.2_2280_v1.0_3D_boot_source.png
    :align: center

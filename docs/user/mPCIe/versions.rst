@@ -14,7 +14,7 @@ v1.1, v1.2 and v1.3 boards are supported by the same software. The main features
    * - v1.3
      - * PCIe Gen 3 support
        * TDD control signal output on U.FL connector (J2)
-       * 1PPS input or output on U.FL connector (J5)
+       * 1PPS input and output combined on U.FL connector (J5), direction selectable
        * ESD protection on RF and GNSS antenna connectors
    * - v1.2
      - * RF control / GPIO connector (X8)

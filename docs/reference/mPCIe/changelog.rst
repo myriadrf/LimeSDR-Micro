@@ -12,10 +12,10 @@ The major changes are:
 * Changed GNSS power rail from VCC3P3_CLK to VCC3P3 to minimize GNSS module spurs in RF TX.
 * Removed 74LVC1G3157FZ4 analog mux for CLK_XO/CLK_IN clock mux.
 * Replaced LMK00105 clock buffer with LMK00101. No external mux is required because LMK00101 has two inputs.
-* Connected RF TX switch control directly to LA9310 BB chip (TRX0/GPIO_07) for better TX isolation in inactive time window.
+* Connected RF TX switch control directly to LA9310 BB chip (TXRX1/GPIO_08) for better TX isolation in inactive time window.
 * LMS_TXEN connected to LA_CFG_TEST_PORT_DIS (LNA1_EN/GPIO_11) line via 1.8 -> 3.3V conversion.
 * Added secure key option (NF due to I2C address conflict with switching regulator).
-* Added U.FL connector for LA_PA_EN
+* Added U.FL connector for LA_PA_EN.
 * Connected U.FL connector to EXT_PPS mux for EXT_PPS_IN/EXT_PPS_OUT selection.
 * X3 (RX AUX) circuit removed.
 * Altium variant function enabled to more conveniently manage components assembly info, alternatives and to more easily generate manufacturing information such as BOM and PCB views.
@@ -31,19 +31,15 @@ Board size and main components positions remained the same.
 Minor Changes
 =============
 
-* Updated diagrams
-* Cosmetic changes (notes etc.)
-* Fitted ESDs (TXA, RXA, RXB, GNSS_ANT)
-* Changed HW_VER from 0 to 1
+* Updated diagrams.
+* Cosmetic changes (notes etc.).
+* Fitted ESDs (TXA, RXA, RXB, GNSS_ANT).
+* Changed HW_VER from 0 to 1.
 
 Transmit Control
 ================
 
 Connected RF TX switch control directly to LA9310 BB chip for better TX isolation in inactive time window.
-
-LA_CFG_TEST_PORT_DIS line via 1.8 -> 3.3V conversion disconnected from LA_LNA1_EN and connected to LMS_TXEN.
-
-
 
 .. figure:: /images/LimeSDR-Micro_mPCIe_v1.3_changes_TXCTL1.png
   :width: 600
@@ -60,14 +56,14 @@ Changed mPCIe LA_CFG_BOOT_SRC0 net to LA_CFG_BOOT_SRC1 (TRX1/GPIO_08) (level con
 
   Figure 3. TDD0_GPIO
 
-Added U.FL connector for TDD1_GPIO (LA_PA_EN). Placed instead RX_AUX (X3) connector.
+Added U.FL connector for TDD1_GPIO (LA_PA_EN). Placed instead of RX_AUX (X3) connector.
 
 .. figure:: /images/LimeSDR-Micro_mPCIe_v1.3_changes_PAEN.png
   :width: 600
 
   Figure 4. TDD1_GPIO (LA_PA_EN) connector
 
-TDD0_GPIO (LA_TRX1) and TDD1_GPIO (LA_PA_EN) lines can operate from LA9310 timer independently. LA_TRX1 is dedicated for internal RF TX switch control and its polarity depends on selected active channel. LA_PA_EN is dedicated for external RFFE control and can always maintain same polarity.
+TDD0_GPIO (LA_TRX1) and TDD1_GPIO (LA_PA_EN) lines can operate from LA9310 timer independently. LA_TRX1 is dedicated for internal RF TX switch control and its polarity depends on the selected active channel. LA_PA_EN is dedicated for external RFFE control and can always maintain the same polarity.
 
 LA_CFG_TEST_PORT_DIS line via 1.8 -> 3.3V conversion disconnected from LA_LNA1_EN and connected to LMS_TXEN.
 
@@ -82,9 +78,9 @@ LA_CFG_TEST_PORT_DIS line via 1.8 -> 3.3V conversion disconnected from LA_LNA1_E
 Baseband Processor
 ==================
 
-Added testpoint for LA_CFG_BOOT_SRC0 to easier change boot mode to I2C EEPROM.
+Added test point for LA_CFG_BOOT_SRC0 to make it easier to change boot mode to I2C EEPROM.
 
-Changed LA_CFG_PCIE_GEN configuration to 1: PCIe interface will allow negotiation to PCIe Gen3 (8 Gbit/s) frequencies.
+Changed LA_CFG_PCIE_GEN configuration to 1: PCIe interface will allow negotiation to PCIe Gen3 (8 GT/s) speeds.
 
 .. figure:: /images/LimeSDR-Micro_mPCIe_v1.3_changes_LA.png
   :width: 600
@@ -150,11 +146,11 @@ Renamed TX_SW to EXT_PPS_SEL and connected to EXT_PPS mux control.
 
   Figure 12. I2C expander
 
-Connected LA_I2C to FPC connector instead GND pins via 0R resistors.
+Connected LA_I2C to FPC connector instead of GND pins via 0R resistors.
 
 Changed LA_CFG_BOOT_SRC0 net to LA_CFG_BOOT_SRC1 (level converter TDD0_GPIO_LS->TDD0_GPIO).
 
-LA_CFG_PCIE_GEN line connected via 0R (LNA2_EN_LS) and via 1.8 -> 3.3V conversion (LA_LNA2_EN) replaced LA_LNA1_EN line RFCTL FPC connector and mPCIe pin 45.
+LA_CFG_PCIE_GEN line connected via 0R (LNA2_EN_LS) and via 1.8 -> 3.3V conversion (LA_LNA2_EN) replaced LA_LNA1_EN line on RFCTL FPC connector and mPCIe pin 45.
 
 .. figure:: /images/LimeSDR-Micro_mPCIe_v1.3_changes_FPC1.png
   :width: 600
@@ -211,8 +207,8 @@ v1.2
 
 LimeSDR Micro v1.2 board is designed using LimeSDR Micro v1.1 (mPCIe) project as base. 
 The reference clock structure has been changed, replacing the separate general-purpose buffers with one dedicated clock buffer. 
-This should improve clock parameters such as phase jitter. A JST connector for RFCTL signals has also been added. 
-Added the ability to supply an external 3.3V voltage to the lines of that voltage, bypassing the switching regulators and thus avoiding the voltage drop.
+This should improve clock parameters such as phase jitter. An FPC connector for RFCTL signals has also been added. 
+Added the ability to supply an external 3.3 V voltage to the 3.3 V lines, bypassing the switching regulators and thus avoiding the voltage drop.
 
 Board size and main components positions remained the same.
 
@@ -236,7 +232,7 @@ Changed reset circuit as shown in Figure 20.
   
   Figure 20. Baseband processor reset circuit changes
 
-Disconnected LA_GPIO_05, LA_GPIO_06 and LA_CFG_BOOT_SRC1 from TDD control signals and connected to testpoints as shown in Figure 21.
+Disconnected LA_GPIO_05, LA_GPIO_06 and LA_CFG_BOOT_SRC1 from TDD control signals and connected to test points as shown in Figure 21.
 
 .. figure:: /images/LimeSDR-Micro_v1.2_changes_BB_signal.png
   :width: 600
@@ -262,7 +258,7 @@ Added LMK buffer with 1.8V and 3.3V outputs as shown in Figure 23.
 
 Changed XO DAC from AD5693RACPZ-1RL7 (A grade, INL +-8LSB, internal reference, VLOGIC) to AD5693BCPZ-RL7 (B grade, INL +-3LSB, no internal reference, LDAC).
 
-Changed R162 to NF, R161 to fit to tie LDAC pin low and DAC updates when new data is written to the input register.
+Changed R162 to NF and R161 to fit to tie the LDAC pin low, so that the DAC updates when new data is written to the input register.
 
 Connected XO DAC VREF directly to external 2.5V reference source (R164 changed to 0R, R166 to NF).
 
@@ -276,7 +272,7 @@ All XO DAC changes are shown in Figure 24.
 Power
 =====
 
-Renamed switching regulators outputs nets VCC3P3 and VCC_CLK to VCC3P3_SW and VCC_CLK_SW accordingly as shown in Figure 25.
+Renamed switching regulator output nets VCC3P3 and VCC_CLK to VCC3P3_SW and VCC_CLK_SW accordingly as shown in Figure 25.
 
 .. figure:: /images/LimeSDR-Micro_v1.2_changes_SWREG.png
   :width: 600
@@ -285,7 +281,7 @@ Renamed switching regulators outputs nets VCC3P3 and VCC_CLK to VCC3P3_SW and VC
 
 Removed VCC1P8_CLK and VCCIO_CLK power nets and LC filters.
 
-Added power rails selection for VCC3P3 and VCC_CLK (directly connection option to VCC_EXT) as shown in Figure 26.
+Added power rails selection for VCC3P3 and VCC_CLK (direct connection option to VCC_EXT) as shown in Figure 26.
 
 .. figure:: /images/LimeSDR-Micro_v1.2_changes_VSEL.png
   :width: 600
@@ -302,7 +298,7 @@ Changed Voltage reference from LM4040C30FTADICT-ND (3.0V) to AS431ANTR-G1DICT-ND
 Miscellaneous
 =============
 
-Renamed I2C expanders (IC15) GPB7 pin PCIE_RESERVED to EXP_GPB7 as shown in Figure 28 and connected it to RFCTL/GPIO connector (X8) pin 8.
+Renamed I2C expander (IC15) GPB7 pin PCIE_RESERVED to EXP_GPB7 as shown in Figure 28 and connected it to RFCTL/GPIO connector (X8) pin 8.
 
 .. figure:: /images/LimeSDR-Micro_v1.2_changes_I2Cexp.png
   :width: 600

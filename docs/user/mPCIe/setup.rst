@@ -9,14 +9,14 @@ LimeSDR Micro mPCIe should be plugged into a Mini PCIe slot on the host device.
 The host must provide a PCIe x1 interface (Gen 3 recommended) and supply power (3.3 V) via the Mini PCIe connector.
 
 .. note::
-   LimeSDR Micro mPCIe v1.2 and older boards are configured for PCIe Gen2 (5 GT/s) by default.
+   LimeSDR Micro mPCIe v1.2 and older boards are configured for PCIe Gen2 (5 GT/s) by default. v1.3 boards support PCIe Gen3 (8 GT/s).
 
 Cooling
 =======
 
 Depending on the application, host system and ambient temperature, additional cooling may be required to ensure reliable operation of the LimeSDR Micro board. This may be in the form of airflow through the host system, or a dedicated heatsink fitted to the board.
 
-When designing a cooling solution for a LimeSDR Micro mPCIe–based system, power dissipation should be evaluated based on the specific user configuration and use case. In general, the LimeSDR Micro mPCIe cooling solution should be designed to dissipate at least 4 W of power, providing sufficient thermal margin to ensure safe and reliable operation during peak loads.
+When designing a cooling solution for a LimeSDR Micro mPCIe-based system, power dissipation should be evaluated based on the specific user configuration and use case. In general, the LimeSDR Micro mPCIe cooling solution should be designed to dissipate at least 4 W of power, providing sufficient thermal margin to ensure safe and reliable operation during peak loads.
 
 .. note::
    In the event of errors, instability or reduced performance, check the board temperature to ensure that it is within the specified operating range.
@@ -29,7 +29,7 @@ RF Connections
   
   Figure 4. LimeSDR Micro mPCIe v1.x board top with RF connector positions
 
-Figure 4 shows the LimeSDR Micro mPCIe v1.3 board. On LimeSDR Micro mPCIe v1.1 and v1.2, the J2 position is occupied by connector X3 (RX AUX), which is not connected.
+Figure 4 shows the LimeSDR Micro mPCIe v1.3 board. On LimeSDR Micro mPCIe v1.1 and v1.2, connector X3 (RX AUX, not connected) is fitted in the location used by J2 on newer boards.
 
 .. table:: Table 2. RF Connectors
 

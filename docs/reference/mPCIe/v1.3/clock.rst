@@ -3,7 +3,7 @@ Clock Distribution
 
 The LimeSDR Micro mPCIe v1.3 board clock distribution block diagram is shown in Figure 7.
 
-.. figure:: /images/LimeSDR-Micro_mPCIe_v1.3_diagrams_r0_clock.png
+.. figure:: /images/LimeSDR-Micro_mPCIe_v1.3_diagrams_r1_clock.png
   :width: 600
 
   Figure 7. LimeSDR Micro mPCIe v1.3 board clock distribution block diagram
@@ -24,17 +24,17 @@ Main VCTCXO parameters are listed in Table 12.
      - ± 1 ppm max
    * - Stability (-40 to 85 °C)
      - ± 50 ppb max
-   * - Long term stability (first year)
+   * - Long-term stability (first year)
      - ± 2 ppm max, ± 1.5 ppm max
    * - Control voltage range
-     - 0.5 V .. 2.5 V
+     - 0.5 V to 2.5 V
    * - Frequency tuning
      - ± 5 ppm 
    * - Slope
      - +7.5 ppm/V
 
 Clock buffer IC17 selects the clock source: the on-board VCTCXO XO1 (CLK_XO) or an external clock (CLK_IN) 
-from U.FL connector J4, or from the mPCIe connector (X8) when R151 is fitted. The source is selected by I/O expander 
+from U.FL connector J4 (CLK_IN_EXT), or from the mPCIe connector (X8, PCIE_CLK_IN) when R151 is fitted. The source is selected by I/O expander 
 output EXT_CLK_CTRL. The buffered clock signals (LMK_CLKOUT1 and LMK_CLKOUT4) can also be fed to other boards 
 through U.FL connector J3 and the mPCIe connector (X8). LMK_CLKOUT4 reaches the mPCIe connector through analogue 
 switch IC18, controlled by I/O expander output SMB_CLK_CTRL.

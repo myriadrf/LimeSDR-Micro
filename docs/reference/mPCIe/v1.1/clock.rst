@@ -24,10 +24,10 @@ Main VCTCXO parameters are listed in Table 12.
      - ± 1 ppm max
    * - Stability (-40 to 85 °C)
      - ± 50 ppb max
-   * - Long term stability (first year)
+   * - Long-term stability (first year)
      - ± 2 ppm max, ± 1.5 ppm max
    * - Control voltage range
-     - 0.5 V .. 2.5 V
+     - 0.5 V to 2.5 V
    * - Frequency tuning
      - ± 5 ppm 
    * - Slope
@@ -36,7 +36,7 @@ Main VCTCXO parameters are listed in Table 12.
 The VCTCXO output (CLK_XO) is buffered by level translators IC16 (to the ADF4002 phase detector) and IC17 (CLK_OUT). 
 Analogue switch IC19 selects the LMS7002M clock source (LMS_CLK): the on-board VCTCXO (CLK_XO) or an external clock (CLK_IN). 
 The source is selected by I/O expander output EXT_CLK_CTRL. By default, CLK_IN is connected to both U.FL connector J1 
-(through R163) and the mPCIe connector (X10, through R133), so only one external clock source should be connected at a time. 
+(CLK, through R163) and the mPCIe connector (X10, PCIE_CLK_IN, through R133), so only one external clock source should be connected at a time. 
 The buffered clock signal CLK_OUT can be fed to other boards through the mPCIe connector (X10), via analogue switch IC22 
 controlled by I/O expander output SMB_CLK_CTRL. J1 can be used as a clock output by fitting R166 and removing R163.
 

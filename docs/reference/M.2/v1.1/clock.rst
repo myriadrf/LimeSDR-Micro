@@ -24,17 +24,17 @@ Main VCTCXO parameters are listed in Table 12.
      - ± 1 ppm max
    * - Stability (-40 to 85 °C)
      - ± 50 ppb max
-   * - Long term stability (first year)
+   * - Long-term stability (first year)
      - ± 2 ppm max, ± 1.5 ppm max
    * - Control voltage range
-     - 0.5 V .. 2.5 V
+     - 0.5 V to 2.5 V
    * - Frequency tuning
      - ± 5 ppm 
    * - Slope
      - +7.5 ppm/V
 
 Clock buffer IC16 selects the clock source: the on-board VCTCXO XO1 (CLK_XO) or an external clock (CLK_IN) 
-from MHF4 connector J4, or from the M.2 connector (X9) when R155 is fitted. The buffered clock signals 
+from MHF4 connector J4 (CLK_IN_EXT), or from the M.2 connector (X9, M.2_CLK_IN) when R155 is fitted. The buffered clock signals 
 (LMK_CLKOUT1 and LMK_CLKOUT7) can also be fed to other boards through MHF4 connector J3 and the M.2 connector (X9).
 
 The board clock lines and related signals are listed in Table 13.
@@ -44,7 +44,7 @@ The board clock lines and related signals are listed in Table 13.
     +----------------------+---------------------------+------------------+-----------------------------------------------------+
     | **Source**           | **Schematic signal name** | **I/O standard** | **Description**                                     |
     +======================+===========================+==================+=====================================================+
-    | External (J4)        | CLK_IN                    | 3.3 V            | External reference clock input (MHF4)               |
+    | External (J4)        | CLK_IN_EXT                | 3.3 V            | External reference clock input (MHF4)               |
     +----------------------+---------------------------+------------------+-----------------------------------------------------+
     | External (J6)        | ADF_REF_IN                | 3.3 V            | External phase detector input (MHF4)                |
     +----------------------+---------------------------+------------------+-----------------------------------------------------+

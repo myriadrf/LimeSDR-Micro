@@ -5,7 +5,7 @@ Boot Source
 
    This topic involves hardware modifications and can harm the device if performed incorrectly. Proceed with caution.
 
-This guide describes how to select the boot source for the onboard `NXP LA9310`_ baseband processor. The LA9310 supports two boot sources:
+This guide describes how to select the boot source for the on-board `NXP LA9310`_ baseband processor. The LA9310 supports two boot sources:
 
 - ROM. Default option for classic LA9310 use cases.
 - I\ :sup:`2`\ C EEPROM. This option is better suited for general purpose SDR that can be plugged into any system.
