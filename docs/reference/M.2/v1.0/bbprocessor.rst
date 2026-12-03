@@ -3,7 +3,7 @@ Baseband Processor
 
 The LimeSDR Micro M.2 v1.0 board is built around the `NXP LA9310`_ baseband processor (IC6). The LA9310 contains an Arm Cortex-M4 core and a VSPA (Vector Signal Processing Accelerator) DSP. It connects the LMS7002M RF transceiver to the host over PCIe and controls the other devices on the board.
 
-This section describes the LA9310 boot configuration, its baseband RF channels, and the digital interfaces used on the board.
+This section describes the LA9310 boot configuration, its baseband channels, and the digital interfaces used on the board.
 
 Configuration
 =============
@@ -24,8 +24,8 @@ The default configuration is:
 
    Some configuration pins also drive other circuits: pin M14 drives ``LA_TRX0`` on X8 (through IC8) and ``M.2_TRX0`` on the M.2 connector, pin M15 drives ``LA_LNA1_EN`` on X8 (through IC9) and ``M.2_LNA1_EN``, and pin P14 drives ``LA_PA_EN`` on X8 (through IC9) and ``M.2_PA_EN``. While the LA9310 is in reset, these signals follow the configuration pin levels.
 
-RF
-==
+Baseband
+========
 
 The NXP LA9310 provides two main baseband receive channels (RX0 and RX1) that accept differential I/Q baseband signals for digital processing, and one transmit channel (TX) that outputs differential I/Q baseband signals for conversion to RF by external radio circuitry. Additionally, two receive observation channels (RO0 and RO1) allow sampling of external I/Q baseband signals for monitoring, feedback, and signal analysis.
 

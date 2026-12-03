@@ -3,7 +3,7 @@ Baseband Processor
 
 The LimeSDR Micro mPCIe v1.1 board is built around the `NXP LA9310`_ baseband processor (IC6). The LA9310 contains an Arm Cortex-M4 core and a VSPA (Vector Signal Processing Accelerator) DSP. It connects the LMS7002M RF transceiver to the host over PCIe and controls the other devices on the board.
 
-This section describes the LA9310 boot configuration, its baseband RF channels, and the digital interfaces used on the board.
+This section describes the LA9310 boot configuration, its baseband channels, and the digital interfaces used on the board.
 
 Configuration
 =============
@@ -24,8 +24,8 @@ The default configuration is:
 
    Pin P14 also drives ``TDD0_GPIO`` (R129, IC13) on mPCIe pin 17. While the LA9310 is in reset, this signal follows the configuration pin level. See `GPIOs`_.
 
-RF
-==
+Baseband
+========
 
 The NXP LA9310 provides two main baseband receive channels (RX0 and RX1) that accept differential I/Q baseband signals for digital processing, and one transmit channel (TX) that outputs differential I/Q baseband signals for conversion to RF by external radio circuitry. Additionally, two receive observation channels (RO0 and RO1) allow sampling of external I/Q baseband signals for monitoring, feedback, and signal analysis.
 
