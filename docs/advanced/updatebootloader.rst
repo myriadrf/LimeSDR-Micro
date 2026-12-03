@@ -56,8 +56,23 @@ Updating the Bootloader
    If any other message is displayed, or if the utility reports an error, copy the error message and contact the Lime Microsystems support team for further assistance.
 
 8. After successful programming, shut down the host computer using the normal operating system shutdown procedure.
-9. Once the computer has completely powered off, set the board's boot source to I\ :sup:`2`\ C EEPROM. See :doc:`/advanced/boot_source/index` for instructions specific to your board's form factor and version.
-10. The board is now ready for the subsequent functional test procedure.
+9. Once the computer has completely powered off, set the board's boot source to I\ :sup:`2`\ C EEPROM. See :doc:`/advanced/bootsource/index` for instructions specific to your board's form factor and version.
+10. Power on the host computer and allow the operating system to boot completely.
+11. Open a terminal window and verify that the DUT is detected with the new vendor and device IDs provided by the updated bootloader:
+
+    .. code-block:: shell
+
+       lspci -d 2058:001d
+
+    The updated bootloader reports vendor ID ``2058`` and device ID ``001d``, which differ from the NXP IDs (``1957:1c12``) reported by the ROM bootloader in step 5. If the update was successful, the DUT is listed in the command output, for example:
+
+    .. code-block:: text
+
+       04:00.0 RF controller: Lime Microsystems Ltd. LA9310 [LimeSDR Micro] (rev 01)
+
+    The bus address at the start of the line (``04:00.0`` in this example) depends on the host system. If no devices are listed, shut down the host computer, check that the boot source is set to I\ :sup:`2`\ C EEPROM and that the DUT is seated correctly in the M.2 connector, and repeat the check. If the DUT is still not listed, contact the Lime Microsystems support team.
+
+12. The board is now ready for the subsequent functional test procedure.
 
 .. note::
 
