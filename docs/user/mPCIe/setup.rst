@@ -33,25 +33,25 @@ Figure 4 shows the LimeSDR Micro mPCIe v1.3 board. On LimeSDR Micro mPCIe v1.1 a
 
 .. table:: Table 2. RF Connectors
 
-  +--------------+----------------+---------+--------------------+-----------------------------------------+
-  | Connector ID | Connector type | RF band | Recommended range  |                   Note                  |
-  +==============+================+=========+====================+=========================================+
-  | X1           | U.FL           | TX low  | Below 2.6 GHz      | Channel A transmit low frequency range  |
-  |              |                +---------+--------------------+-----------------------------------------+
-  |              |                | TX high | 2.6 GHz and above  | Channel A transmit high frequency range |
-  +--------------+----------------+---------+--------------------+-----------------------------------------+
-  | X2           | U.FL           | RX low  | Below 1.5 GHz      | Channel A receive low frequency range   |
-  |              |                +---------+--------------------+-----------------------------------------+
-  |              |                | RX wide | 1.5 GHz to 2.2 GHz | Channel A receive wide frequency range  |
-  |              |                +---------+--------------------+-----------------------------------------+
-  |              |                | RX high | 2.2 GHz and above  | Channel A receive high frequency range  |
-  +--------------+----------------+---------+--------------------+-----------------------------------------+
-  | X4           | U.FL           | RX low  | Below 1.5 GHz      | Channel B receive low frequency range   |
-  |              |                +---------+--------------------+-----------------------------------------+
-  |              |                | RX wide | 1.5 GHz to 2.2 GHz | Channel B receive wide frequency range  |
-  |              |                +---------+--------------------+-----------------------------------------+
-  |              |                | RX high | 2.2 GHz and above  | Channel B receive high frequency range  |
-  +--------------+----------------+---------+--------------------+-----------------------------------------+
+  +--------------+----------------+---------+-----------------------------+-----------------------------------------+
+  | Connector ID | Connector type | RF band | Recommended range           |                   Note                  |
+  +==============+================+=========+=============================+=========================================+
+  | X1           | U.FL           | TX low  | Below 2.5 GHz               | Channel A transmit low frequency range  |
+  |              |                +---------+-----------------------------+-----------------------------------------+
+  |              |                | TX high | Above 2.5 GHz               | Channel A transmit high frequency range |
+  +--------------+----------------+---------+-----------------------------+-----------------------------------------+
+  | X2           | U.FL           | RX low  | Below 1.5 GHz               | Channel A receive low frequency range   |
+  |              |                +---------+-----------------------------+-----------------------------------------+
+  |              |                | RX wide | Between 1.5 GHz and 2.2 GHz | Channel A receive wide frequency range  |
+  |              |                +---------+-----------------------------+-----------------------------------------+
+  |              |                | RX high | Above 2.2 GHz               | Channel A receive high frequency range  |
+  +--------------+----------------+---------+-----------------------------+-----------------------------------------+
+  | X4           | U.FL           | RX low  | Below 1.5 GHz               | Channel B receive low frequency range   |
+  |              |                +---------+-----------------------------+-----------------------------------------+
+  |              |                | RX wide | Between 1.5 GHz and 2.2 GHz | Channel B receive wide frequency range  |
+  |              |                +---------+-----------------------------+-----------------------------------------+
+  |              |                | RX high | Above 2.2 GHz               | Channel B receive high frequency range  |
+  +--------------+----------------+---------+-----------------------------+-----------------------------------------+
 
 .. note::
   The recommended frequency ranges are approximate values that cover most use cases, not hard limits of the RF paths. The optimum path may vary depending on other factors, such as the antenna and RF front-end parameters.
