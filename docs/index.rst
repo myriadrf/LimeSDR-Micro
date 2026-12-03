@@ -7,6 +7,7 @@ Introduction
    Introduction <self>
    user/index
    reference/index
+   advanced/index
    developer/index
 
 .. figure:: /images/limesdr-micro-m2-2280-mpcie-01_jpg_gallery-lg.jpg
@@ -34,7 +35,7 @@ RF
      - Value
      - Notes
    * - Configuration
-     - MISO (1T2R expandable to 1T4R)
+     - SIMO (1T2R expandable to 1T4R) [#rxexp]_
      - Full-duplex
    * - Frequency Range
      - 30 MHz – 3.8 GHz
@@ -55,13 +56,15 @@ RF
      - 89 dB
      - LNA + TIA + PGA combined
 
+.. [#rxexp] As supplied, LimeSDR Micro operates in a SIMO configuration with one transmit and two receive channels. It can be expanded to up to four receive channels via two analogue baseband inputs on the RX observation FPC connector.
+
 Digital Interface
 =================
 
 LimeSDR Micro options:
 
-* M.2 2280 B+M key edge connector with PCIe Gen 3 x1.
-* Mini PCIe edge connector with PCIe Gen 3 x1.
+* M.2 2280 B+M key edge connector with PCIe x1 (Gen 3 on v1.1 and v1.2, Gen 2 on v1.0).
+* Mini PCIe edge connector with PCIe x1 (Gen 3 on v1.3, Gen 2 on v1.1 and v1.2).
 
 Power Supply
 ============
@@ -73,9 +76,9 @@ Power Supply
   +===================+===========+===============+
   | **Input Voltage** | 3.3 V DC  | mPCIe and M.2 |
   +-------------------+-----------+---------------+
-  | **Maximum Power** | TBC       | M.2           |
+  | **Maximum Power** | 8.25 W    | M.2           |
   |                   +-----------+---------------+
-  |                   | TBC       | mPCIe         |
+  |                   | 4 W       | mPCIe         |
   +-------------------+-----------+---------------+
 
 .. note::
@@ -135,16 +138,16 @@ Devices
 Clock system
 ============
 
-* 30.72 MHz on board VCTCXO
+* 30.72 MHz on-board VCTCXO
 * VCTCXO may be tuned by GPSDO function or external PPS reference
 * Reference clock input and output connectors
 * 1PPS input and output
 
-General user inputs/outputs:
-============================
+General user inputs/outputs
+===========================
 
 * 2x Green LEDs
-* 4x GPIOs in GPIO connector
+* 4x GPIOs in GPIO connector (not available on mPCIe v1.1)
 
 Connections
 ===========
@@ -152,12 +155,12 @@ Connections
 * Coaxial RF connectors
 * BB processor JTAG connector (unpopulated)
 * M.2 B+M key / mPCIe edge connector
-* RF Baseband 15-pin FPC connectors
+* Baseband 15-pin FPC connectors (LMS7002M TX2 and LA9310 RX observation)
 
 Purchasing
 **********
 
-Please see the  `Crowd Supply website`_ for purchasing options.
+Please see the `Crowd Supply website`_ for purchasing options.
 
 Regulatory
 **********
