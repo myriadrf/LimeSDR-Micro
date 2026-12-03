@@ -10,5 +10,5 @@ This section covers advanced topics for users who need to go beyond the standard
 .. toctree::
    :maxdepth: 1
 
-   boot_source/index
+   bootsource/index
    updatebootloader

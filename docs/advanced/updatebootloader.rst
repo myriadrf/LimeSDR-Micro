@@ -15,7 +15,7 @@ Updating the Bootloader
 =======================
 
 1. Ensure that the host computer is powered off.
-2. Set the board's boot source to ROM. See :doc:`/advanced/boot_source/index` for instructions specific to your board's form factor and version.
+2. Set the board's boot source to ROM. See :doc:`/advanced/bootsource/index` for instructions specific to your board's form factor and version.
 3. Install the DUT into the host computer's M.2 connector and secure it with the retaining screw.
 
    .. warning::

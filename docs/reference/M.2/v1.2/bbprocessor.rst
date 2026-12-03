@@ -12,7 +12,7 @@ The LA9310 reads its boot configuration from several multi-function pins when it
 
 The default configuration is:
 
-- ``CFG_BOOT_SRC[1:0]`` (pins P15 and M14): ``10``, boot from the I\ :sup:`2`\ C EEPROM. ``CFG_BOOT_SRC1`` is pulled up by R122 and ``CFG_BOOT_SRC0`` is pulled down by R130. Fitting jumper JP1 pulls ``CFG_BOOT_SRC0`` high and selects ROM boot (``11``). See :doc:`/advanced/boot_source/index`.
+- ``CFG_BOOT_SRC[1:0]`` (pins P15 and M14): ``10``, boot from the I\ :sup:`2`\ C EEPROM. ``CFG_BOOT_SRC1`` is pulled up by R122 and ``CFG_BOOT_SRC0`` is pulled down by R130. Fitting jumper JP1 pulls ``CFG_BOOT_SRC0`` high and selects ROM boot (``11``). See :doc:`/advanced/bootsource/index`.
 - ``CFG_BOOT_HO`` (pin R14): ``1``, the M4 core starts booting as soon as the reset state machine reaches SYSREADY. Pulled up by R123.
 - ``CFG_RST_HNDSHK`` (pin P14): ``1``, the reset state machine pauses so that software can perform the necessary configuration. Pulled up by R124.
 - ``CFG_TEST_PORT_DIS`` (pin M15): ``1``, the test port is disabled. Pulled up by R125.
